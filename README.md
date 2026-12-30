@@ -1,19 +1,21 @@
 # Hi, I'm Birchove
 
-**Computer Science & Biological Science @ Southeast University**
+**Computer Science Undergraduate @ Southeast University**
 
 I like figuring out how things work — and occasionally, how to make them a little more interesting.
 
-I'm an undergraduate student pursuing a double bachelor's degree in Computer Science and Technology and Biological Science.
+I'm currently studying Computer Science and Technology at Southeast University, with an academic background in Biological Science as well.
 
-My interests lie in a few seemingly different areas:
+Beauty and knowledge, in their own right, fascinate me. Perhaps that's why I'm drawn to games: few creative fields bring together technology, art, storytelling, music, and human experience quite like they do.
+
+My interests include:
 
 - **Computer Graphics** — rendering, graphics programming, and game engines.
 - **Game Development** — gameplay systems, mechanics, and interactive experiences.
 - **AI Systems** — agents, multi-agent collaboration, and practical applications.
-- **A bit of everything else** — from software tools to writing and documenting the world around me.
+- **Writing & Humanities** — literature, contemporary culture, and documenting the world around me.
 
-I enjoy going beyond making things work: understanding why they work, and making them work well.
+I'm curious about how things work, but also about why we create them in the first place.
 
 ---
 
@@ -33,6 +35,9 @@ A personal real-time rendering project built with modern OpenGL. An ongoing expl
 ### [Feibai-GameJam](https://github.com/Birchove/Feibai-GameJam)
 *Game Development · Creative Mechanics*
 
+<img width="1710" height="954" alt="image" src="https://github.com/user-attachments/assets/d2a5d5c7-051c-4767-ace3-0b9aee4d96be" />
+
+
 **An ink-wash-inspired roguelike card game.**
 
 A game project exploring how traditional Chinese aesthetics and cultural elements can become interactive mechanics, including a system built around momentum and classical Chinese poetry.
@@ -42,14 +47,20 @@ A game project exploring how traditional Chinese aesthetics and cultural element
 ### [Rigora](https://github.com/Birchove/rigora)
 *AI Agents · Research Workflows*
 
+<img width="1710" height="907" alt="image" src="https://github.com/user-attachments/assets/7880c55a-f7f6-4a70-a99d-2a914367b6da" />
+
 **An AI research exploration companion.**
 
 An agent-based system designed to help users examine ideas, develop research plans, and evaluate possible directions through structured workflows.
 
 `Python` `AI Agents` `Multi-stage Workflows`
 
-### [UkiyoE](https://github.com/Birchove/UkiyoE)
+
+
+### [UkiyoE (浮世微言)](https://github.com/Birchove/UkiyoE)
 *Writing · Contemporary Culture*
+<img width="1710" height="909" alt="image" src="https://github.com/user-attachments/assets/bccfb9d3-bfd8-4501-a7f4-257aa2cbd32e" />
+
 
 **A modern notebook of the world.**
 
@@ -73,6 +84,15 @@ Some smaller projects, experiments, and learning notes:
 
 ---
 
+## Writing & Notes
+
+I also write about things that interest me, from computer science and technology to literature, culture, and everyday observations.
+
+- **[Zhihu](https://www.zhihu.com/people/meng-dong-de-xiao-bai-yi-mei)** — Articles, technical notes, translations, and occasional reflections.
+- **[UkiyoE](https://github.com/Birchove/UkiyoE)** — A more personal attempt to observe and record the world.
+
+---
+
 ## Currently Interested In
 
 | Area | Topics |
@@ -88,12 +108,16 @@ I value fundamentals, clear abstractions, and building things that are actually 
 
 ## A Few Things About Me
 
-- Southeast University — Double Bachelor's Degree in Computer Science and Technology & Biological Science.
 - Jiangsu Undergraduate Mathematics Contest — Provincial First Prize, 2025.
 - TEDxSEU — Deputy Lead, Speaker Group, 2025.
+
+For conversations, collaborations, or just exchanging ideas:
+
+- Email: [zhaoxuanwang666@gmail.com](mailto:zhaoxuanwang666@gmail.com)
+- Zhihu: [唯有少年心](https://www.zhihu.com/people/meng-dong-de-xiao-bai-yi-mei)
 
 ---
 
 <p align="center">
-  <i>Still learning, still building, still figuring things out.</i>
+  <i>Still learning, still building, and still finding things worth being fascinated by.</i>
 </p>
