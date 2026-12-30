@@ -26,6 +26,9 @@ A few things I've been building.
 ### [mini-opengl-renderer](https://github.com/Birchove/mini-opengl-renderer)
 *Real-Time Rendering · Computer Graphics*
 
+<img width="1599" height="1246" alt="clipboard_2026-12-30_20-13" src="https://github.com/user-attachments/assets/c77a6614-9155-4f21-838e-b2a6eba671a7" />
+
+
 **A small renderer, built from the ground up.**
 
 A personal real-time rendering project built with modern OpenGL. An ongoing exploration of computer graphics, rendering techniques, and graphics programming.
