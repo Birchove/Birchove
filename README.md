@@ -114,7 +114,7 @@ I value fundamentals, clear abstractions, and building things that are actually 
 For conversations, collaborations, or just exchanging ideas:
 
 - Email: [zhaoxuanwang666@gmail.com](mailto:zhaoxuanwang666@gmail.com)
-- Zhihu: [唯有少年心](https://www.zhihu.com/people/meng-dong-de-xiao-bai-yi-mei)
+- Zhihu: [唯有少年心](https://www.zhihu.com/people/Birchove)
 
 ---
 
